@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Account Deletion — Upstocker</title>
+    <style>
+      :root {
+        --brand-yellow: #f7c600;
+        --brand-dark: #111827;
+        --muted: #6b7280;
+      }
+      body {
+        font-family:
+          system-ui,
+          -apple-system,
+          Segoe UI,
+          Roboto,
+          "Helvetica Neue",
+          Arial;
+        line-height: 1.6;
+        color: var(--brand-dark);
+        margin: 0;
+        background: #fffbe6;
+      }
+      .wrap {
+        max-width: 820px;
+        margin: 36px auto;
+        padding: 28px;
+        background: #fff;
+        border-radius: 12px;
+        box-shadow: 0 6px 24px rgba(17, 24, 39, 0.06);
+      }
+      header {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        border-bottom: 1px solid #f3f4f6;
+        padding-bottom: 18px;
+        margin-bottom: 18px;
+      }
+      header img {
+        width: 72px;
+        height: 72px;
+        object-fit: contain;
+      }
+      header h1 {
+        font-size: 20px;
+        margin: 0;
+        color: var(--brand-dark);
+      }
+      p,
+      ul {
+        color: #1f2937;
+      }
+      ul {
+        padding-left: 1.1rem;
+      }
+      .note {
+        background: linear-gradient(
+          90deg,
+          rgba(247, 198, 0, 0.06),
+          rgba(255, 255, 255, 0)
+        );
+        border-left: 4px solid var(--brand-yellow);
+        padding: 12px;
+        border-radius: 6px;
+        color: var(--brand-dark);
+      }
+      a {
+        color: var(--brand-dark);
+      }
+      footer {
+        margin-top: 24px;
+        padding-top: 12px;
+        border-top: 1px dashed #eef2f6;
+        color: var(--muted);
+        font-size: 13px;
+      }
+      @media (max-width: 520px) {
+        .wrap {
+          margin: 18px;
+          padding: 18px;
+        }
+        header img {
+          width: 52px;
+          height: 52px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <header>
+        <img src="upstocker.jpeg" alt="Upstocker logo" />
+        <div>
+          <h1>Request Account Deletion</h1>
+          <p style="margin: 4px 0 0; color: var(--muted); font-size: 13px">
+            How to remove your Upstocker account and data
+          </p>
+        </div>
+      </header>
+
+      <p>
+        Upstocker stores customer contact details (email and mobile), order
+        history and payment references to provide grocery ordering and delivery
+        services. If you wish to permanently delete your account and associated
+        personal data, follow the steps below.
+      </p>
+
+      <h2>How to request deletion</h2>
+      <ol>
+        <li>
+          Send an email from the address associated with your Upstocker account
+          to <a href="mailto:pingwgc@gmail.com">pingwgc@gmail.com</a> with the
+          subject <strong>Account Deletion Request</strong>.
+        </li>
+        <li>
+          Include your full name, the email address and mobile number associated
+          with the account, and any helpful identifiers (order number or
+          delivery address) to help us locate your data.
+        </li>
+        <li>
+          We will verify your request to ensure security and confirm by reply
+          when deletion is completed or if we need additional information.
+        </li>
+      </ol>
+
+      <h2>What will be deleted</h2>
+      <ul>
+        <li>Your contact details (email and mobile) and account profile.</li>
+        <li>Order history, delivery addresses and related metadata.</li>
+        <li>
+          Payment references and tokens stored by Upstocker to manage refunds or
+          recurring payments (note: full card/bank details are handled by our
+          payment processor and may be retained by that processor under their
+          policies).
+        </li>
+        <li>Exports or backups you asked us to store on your behalf.</li>
+      </ul>
+
+      <div class="note">
+        Retention note: we may retain limited records for legal, tax, or
+        fraud-prevention reasons. Payment processors (for example, Razorpay) may
+        retain transaction logs according to their policies; in those cases we
+        will limit retained data to what is strictly necessary and notify you
+        when applicable.
+      </div>
+
+      <p>
+        Requests are typically processed within <strong>7 working days</strong>.
+        If you used a third-party sign-in (for example, Apple or Google),
+        additional verification may be required.
+      </p>
+
+      <h2>Deleting local data</h2>
+      <p>
+        Deleting your Upstocker account does not remove any exported files or
+        local copies you saved to your device. To remove local copies, delete
+        exported files and uninstall the app or clear app data through your
+        device settings.
+      </p>
+
+      <footer>
+        <div>© Upstocker · Effective: March 20, 2026</div>
+      </footer>
+    </main>
+  </body>
+</html>
